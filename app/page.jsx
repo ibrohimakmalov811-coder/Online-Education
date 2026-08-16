@@ -26,8 +26,8 @@ export default function HomePage() {
 
         <div className="relative z-10 text-center px-4 max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-2 glass-card rounded-full text-sm font-medium text-secondary mb-8 animate-slide-up">
-            <span className="w-2 h-2 rounded-full bg-green-400 animate-pulse" />
-            <span><span suppressHydrationWarning>{t("home.badge")}</span></span>
+            <span className="w-2 h-2 animate-pulse rounded-full bg-green-400 animate-pulse" />
+            <span className="animate-pulse"><span suppressHydrationWarning>{t("home.badge")}</span></span>
           </div>
 
           <h1 className="text-5xl md:text-7xl font-black mb-6 leading-tight animate-slide-up stagger-1">

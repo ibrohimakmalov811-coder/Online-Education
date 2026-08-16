@@ -8,8 +8,8 @@ import AuroraBackground from "@/components/AuroraBackground";
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
-  title: "LumiOS — Personal Learning Operating System",
-  description: "Turn your learning goals into roadmaps, your roadmaps into tasks, and your tasks into real progress.",
+  title: "Education center",
+  description: "Siz bu yerda juda ham narsan mustaqili ravishda o'rgana olasiz",
 };
 
 export default function RootLayout({ children }) {
